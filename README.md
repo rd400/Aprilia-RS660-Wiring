@@ -1,2 +1,3 @@
 # Aprilia-RS660-Wiring
-Comprehensive wiring reference 
+
+Had AI go through all my RS660 folders and organize it.
